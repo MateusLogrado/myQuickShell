@@ -4,15 +4,20 @@ import QtQuick
 import "./widgets"
 
 PanelWindow {
+    id: root
+
+    property var modelData
+
     anchors {
         top: true
         left: true
         right: true
     }
 
-    height: 36
+    implicitHeight: 36
     exclusionMode: ExclusionMode.Normal
     aboveWindows: true 
+    screen: modelData
 
 
     Rectangle {
@@ -20,27 +25,26 @@ PanelWindow {
         color: '#aaaab5'
     }
 
-    // Borda do TOPO
     Rectangle {
         anchors.top: parent.top
         width: parent.width
-        height: 2 // Grossura da borda
-        color: '#ffffff' // Cor da borda
+        height: 2 
+        color: '#ffffff' 
     }
 
-    // Borda da ESQUERDA
+    
     Rectangle {
         anchors.left: parent.left
         height: parent.height
-        width: 3 // Grossura da borda
-        color: '#ffffff' // Cor da borda
+        width: 3 
+        color: '#ffffff' 
     }
 
     Rectangle {
         anchors.bottom: parent.bottom
         width: parent.width
         height: 2
-        color: '#000000' // Cor da borda
+        color: '#000000' 
     }
 
     Rectangle {
@@ -53,7 +57,5 @@ PanelWindow {
     Clock {
         anchors.centerIn: parent
     }
-
-    layout
 
 }

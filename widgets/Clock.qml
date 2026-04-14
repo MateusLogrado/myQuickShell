@@ -1,7 +1,6 @@
 import QtQuick
 
 Rectangle {
-    // propriedade customizada (tipos e herança)
     property string timeText: ""
 
 
@@ -13,23 +12,23 @@ Rectangle {
     Rectangle {
         anchors.top: parent.top
         width: parent.width
-        height: 2 // Grossura da borda
-        color: '#000000' // Cor da borda
+        height: 2 
+        color: '#000000'
     }
 
     // Borda da ESQUERDA
     Rectangle {
         anchors.left: parent.left
         height: parent.height
-        width: 2 // Grossura da borda
-        color: '#000000' // Cor da borda
+        width: 2 
+        color: '#000000' 
     }
 
     Rectangle {
         anchors.bottom: parent.bottom
         width: parent.width
         height: 2
-        color: '#ffffff' // Cor da borda
+        color: '#ffffff' 
     }
 
     Rectangle {
@@ -50,7 +49,6 @@ Rectangle {
     }
 
 
-    // Timer — dispara onTriggered a cada 1s
     Timer {
         interval: 1000
         repeat: true
